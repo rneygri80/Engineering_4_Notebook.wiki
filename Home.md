@@ -1,5 +1,4 @@
-Welcome to the Engineering_4_Notebook wiki!
-My legacy:
+Welcome to the Engineering_4_Notebook wiki! This is my engineering legacy:
 
 * If you are stuck you should ask for help. Another set of eyes on a problem is often enough to get past it.
 * Don't try to email 30 pictures of your project from your phone to your computer at one time because it will be too big to send. Send emails with 8 or fewer photo attachments to be safe.
