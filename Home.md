@@ -13,7 +13,7 @@ This is my engineering legacy:
 * The long leg of an LED connects to the resistor
 * Naming files is an art. It is all too easy to forget what you named a file. It helps if you give your files detailed, descriptive names that tell you what's inside.
 * On the subject of files, it is very helpful if you are consistent in where you save your files. Having to track down files across 12 different folders is never fun.
-* Thinking ahead and anticipating future problems will make your life easier. Don't "Cross that bridge when you come to it" if you can effectively deal with the issue in the present.
+* Thinking ahead and anticipating future problems will make your life easier. Don't "cross that bridge when you come to it" if you can effectively deal with the issue in the present.
 
 
 
